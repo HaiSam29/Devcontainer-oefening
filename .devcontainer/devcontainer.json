@@ -1,0 +1,14 @@
+{
+    "name": "Devops devcontainer",
+    "dockerComposeFile": "../docker-compose.yml",
+    "service": "app",
+    "workspaceFolder": "/workspaces/Devcontainer-Oefening",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "dbaeumer.vscode-eslint",
+                "Prisma.prisma"
+            ]
+        }
+    }
+}
